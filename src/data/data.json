@@ -3,10 +3,10 @@
     "id": "profile-001",
     "fullName": "Alinda Alhaji",
     "firstName": "Alinda Alhaji",
-    "professionalTitle": "Office Assistant / Receptionist",
+    "professionalTitle": "Office Assistant / Receptionists",
     "tagline": "Detail-minded support with a people-first approach.",
-    "shortIntroduction": "I build reliable, thoughtful digital products that help people and businesses move forward.",
-    "biography": "> Hello, I'm Alinda Alhaji an organised and dependable office assistant who likes keeping things in order so others can focus on their work. I'm comfortable with filing, data entry, scheduling, handling emails and calls, and preparing documents. I pay close attention to detail, manage my time well and enjoy solving the small problems that come up in a busy office. I'm looking to bring my practical, positive approach to a team that values reliable support.",
+    "shortIntroduction": "Providing friendly, professional front-desk support, welcoming visitors, managing communications, organising office tasks, and ensuring smooth day-to-day operations.",
+    "biography": "As an office assistant and receptionist, I'm the first point of contact for visitors and a steady support to the team behind the front desk. I welcome guests, answer and direct calls, manage appointments and handle incoming mail and emails. I also organise files, enter and update data, prepare documents and keep office supplies stocked. With a friendly manner and close attention to detail, I help visitors feel looked after and the office run smoothly.",
     "profileImage": "../../public/assets/1.jpeg",
     "location": "Dubai, UAE",
     "email": "alhajialinda7@gmail.com ",
@@ -28,7 +28,7 @@
   },
   "about": {
     "title": "A little about me",
-    "description": "> As an office assistant and receptionist, I'm the first point of contact for visitors and a steady support to the team behind the front desk. I welcome guests, answer and direct calls, manage appointments and handle incoming mail and emails. I also organise files, enter and update data, prepare documents and keep office supplies stocked. With a friendly manner and close attention to detail, I help visitors feel looked after and the office run smoothly.",
+    "description": "I provide friendly, professional front-desk support, welcoming visitors, managing communications, organising office tasks, and ensuring smooth day-to-day operations",
     "statistics": [
       { "label": "Years in operation", "value": "2+" },
       { "label": "Work samples", "value": "5+" },
@@ -216,7 +216,7 @@
     "websiteTitle": "Alinda Alhaji — Administration",
     "websiteDescription": "Portfolio of Alinda Alhaji, an office assistant in Dubai.",
     "defaultCv": "https://example.com/alinda-alhaji-cv.pdf",
-    "defaultProfileImage": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85",
+    "defaultProfileImage": "../../public/assets/alilogo.jpeg",
     "sectionVisibility": {
       "about": true,
       "experience": true,
